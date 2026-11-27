@@ -1,0 +1,16 @@
+{
+  "name": "ci-demo-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "mkdir -p dist && cp index.js dist/index.js && echo Build completado en dist/index.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
